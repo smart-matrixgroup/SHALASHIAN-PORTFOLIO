@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Shalashian Deo — Chairman &amp; Managing Director, Matrix Group</title>
+  <meta name="description" content="Shalashian Deo — Chairman & Managing Director of Matrix Group. Business & tax consultant, deal advisor and professional accountant. Founder of S&C Business Consultants. 500+ clients across Sri Lanka." />
+  <meta name="theme-color" content="#f4f5f7" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta property="og:title" content="Shalashian Deo — Matrix Group" />
+  <meta property="og:description" content="Partnering in nation building through professional excellence." />
+  <meta property="og:image" content="assets/cinematic-office.webp" />
+  <link rel="icon" href="assets/phoenix-dark.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="app.css" />
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }
+  </script>
+</head>
+<body class="is-loading">
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__panel loader__panel--l"></div>
+    <div class="loader__panel loader__panel--r"></div>
+    <div class="loader__inner">
+      <div class="loader__mark"><img src="assets/phoenix-dark.webp" alt="" /><span class="loader__shine"></span></div>
+      <p class="loader__word">MATRIX GROUP</p>
+      <div class="loader__bar"><span id="loaderBar"></span></div>
+      <p class="loader__num" id="loaderNum">00</p>
+    </div>
+  </div>
+
+  <aside class="rail" id="rail" aria-label="Social media">
+    <span class="rail__line" aria-hidden="true"></span>
+    <div class="social social--rail" data-social></div>
+    <span class="rail__label">Follow</span>
+  </aside>
+
+  <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+
+  <!-- ============ DESKTOP NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#home" class="nav__brand" aria-label="Back to top">
+      <img src="assets/phoenix-dark.webp" alt="" />
+      <span>Shalashian Deo</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#group">Group</a>
+      <a href="#services">Services</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav__actions">
+      <a href="assets/Shalashian-Deo-CV.pdf" download class="nav__cv">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg><span>CV</span>
+      </a>
+      <a href="#" data-wa class="nav__cta" target="_blank" rel="noopener">
+        <svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Let's talk</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- ============ MOBILE APP BAR ============ -->
+  <header class="appbar" id="appbar">
+    <a href="#home" class="appbar__brand">
+      <img src="assets/phoenix-dark.webp" alt="" />
+      <span><strong>Shalashian Deo</strong><small>Matrix Group</small></span>
+    </a>
+    <a href="assets/Shalashian-Deo-CV.pdf" download class="appbar__btn" aria-label="Download CV">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+    </a>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" data-tab="home">
+      <div class="hero__bg" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <p class="eyebrow fade-in"><span class="eyebrow__line"></span>Chairman &amp; Managing Director · Matrix Group</p>
+        <h1 class="hero__title">
+          <span class="mask"><span class="rise">Shalashian</span></span>
+          <span class="mask"><span class="rise silver">Deo</span></span>
+        </h1>
+        <p class="hero__roles fade-in">Business &amp; Tax Consultant <i>·</i> Deal Advisory <i>·</i> Professional Accountant</p>
+        <p class="hero__lead fade-in">
+          Founder of S&amp;C Business Consultants and chairman of a five-company group that keeps
+          <strong>500+ businesses</strong> across Sri Lanka compliant, funded and growing.
+        </p>
+        <div class="hero__actions fade-in">
+          <a href="assets/Shalashian-Deo-CV.pdf" download class="btn btn--dark">
+            <span class="btn__shine" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+            <span>Download CV</span>
+          </a>
+          <a href="#" data-wa target="_blank" rel="noopener" class="btn btn--light">
+            <svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+            <span>WhatsApp</span>
+          </a>
+        </div>
+        <!-- mobile quick actions (app style) -->
+        <div class="quick fade-in" aria-label="Quick actions">
+          <a href="tel:+94762100757" class="quick__btn"><svg viewBox="0 0 24 24"><use href="#i-phone"/></svg><span>Call</span></a>
+          <a href="#" data-wa target="_blank" rel="noopener" class="quick__btn quick__btn--dark"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+          <a href="mailto:Director.matrixgroups@gmail.com" class="quick__btn"><svg viewBox="0 0 24 24"><use href="#i-mail"/></svg><span>Email</span></a>
+          <a href="assets/Shalashian-Deo-CV.pdf" download class="quick__btn"><svg viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg><span>CV</span></a>
+        </div>
+        <div class="social social--hero fade-in" data-social aria-label="Social media"></div>
+        <ul class="hero__trust fade-in">
+          <li>Registered Auditor</li><li>Authorised Tax Agent</li><li>CA Finalist · MAAT</li>
+        </ul>
+      </div>
+
+      <div class="hero__visual">
+        <canvas id="chrome" aria-hidden="true"></canvas>
+        <figure class="arch" id="arch">
+          <div class="arch__bg" aria-hidden="true"></div>
+          <img class="arch__person" src="assets/portrait-cutout.webp" alt="Shalashian Deo, Chairman & Managing Director of Matrix Group" />
+        </figure>
+        <div class="float-card float-card--a"><strong><span data-count="500">0</span>+</strong><span>clients served</span></div>
+        <div class="float-card float-card--b"><img src="assets/co-deo-emblem.webp" alt="" /><span>Matrix<br /><strong>Group</strong></span></div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Integrity</span><i>◆</i><span>Commitment</span><i>◆</i><span>Innovation</span><i>◆</i><span>Client Focus</span><i>◆</i><span>Excellence</span><i>◆</i><span>Audit</span><i>◆</i><span>Tax</span><i>◆</i><span>Advisory</span><i>◆</i>
+        <span>Integrity</span><i>◆</i><span>Commitment</span><i>◆</i><span>Innovation</span><i>◆</i><span>Client Focus</span><i>◆</i><span>Excellence</span><i>◆</i><span>Audit</span><i>◆</i><span>Tax</span><i>◆</i><span>Advisory</span><i>◆</i>
+      </div>
+    </div>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats" aria-label="At a glance">
+      <div class="stat"><strong><span data-count="500">0</span><em>+</em></strong><span>Clients served</span></div>
+      <div class="stat"><strong><span data-count="5">0</span></strong><span>Group companies</span></div>
+      <div class="stat"><strong><span data-count="20">0</span><em>+</em></strong><span>Professionals</span></div>
+      <div class="stat"><strong><span data-count="4">0</span></strong><span>Offices island-wide</span></div>
+    </section>
+
+    <!-- ============ CINEMATIC ============ -->
+    <section class="cinema" id="about" data-tab="home">
+      <div class="cinema__frame" id="cinemaFrame">
+        <div class="cinema__inner">
+          <img class="cinema__blur" src="assets/cinematic-office.webp" alt="" aria-hidden="true" />
+          <img class="cinema__img" src="assets/cinematic-office.webp" alt="Shalashian Deo at his desk" />
+          <span class="cinema__sweep" aria-hidden="true"></span>
+          <blockquote class="cinema__quote">
+            <p class="cinema__kicker">The Matrix promise</p>
+            <p class="cinema__line"><span class="mask"><span class="rise-s">Insight today.</span></span><span class="mask"><span class="rise-s">A stronger tomorrow.</span></span></p>
+            <p class="cinema__sub">Partnering in nation building through professional excellence.</p>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STORY ============ -->
+    <section class="story">
+      <div class="story__aside">
+        <p class="kicker">01 · The founder</p>
+        <img class="story__mark" src="assets/phoenix-dark.webp" alt="" />
+      </div>
+      <div class="story__body">
+        <h2 class="lead-text" data-words>From an audit trainee in Trincomalee to the chairman of a five-company group trusted by more than five hundred businesses.</h2>
+        <div class="story__cols reveal">
+          <p>Shalashian began in 2012 as an audit trainee at Kreston MNS &amp; Co, served his articles with CA Sri Lanka, then sharpened his craft at <strong>KPMG</strong> — auditing construction, healthcare, trading, service and non-profit organisations.</p>
+          <p>On 5 September 2018 he opened <strong>S&amp;C Reckoning Service</strong>. It was incorporated as <strong>S&amp;C Business Consultants (Pvt) Ltd</strong> in 2021, added statutory audit through <strong>Matrix Auditors &amp; Co</strong> in 2024, and now anchors <strong>Matrix Group</strong>.</p>
+        </div>
+        <div class="signature reveal"><span class="signature__name">Shalashian Deo</span><span class="signature__role">Chairman &amp; MD</span></div>
+      </div>
+    </section>
+
+    <!-- ============ MATRIX GROUP ============ -->
+    <section class="group" id="group" data-tab="group">
+      <div class="head head--center">
+        <p class="kicker kicker--center">02 · Matrix Group</p>
+        <h2 class="display">Five companies. <span class="silver">One vision.</span></h2>
+        <p class="head__sub">Partnering in nation building through professional excellence.</p>
+      </div>
+
+      <div class="constellation" id="constellation">
+        <svg class="constellation__lines" viewBox="0 0 1000 420" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M500 150 C 500 260, 110 260, 110 330" /><path d="M500 150 C 500 260, 305 260, 305 330" />
+          <path d="M500 150 L 500 330" /><path d="M500 150 C 500 260, 695 260, 695 330" /><path d="M500 150 C 500 260, 890 260, 890 330" />
+        </svg>
+        <div class="hub">
+          <span class="hub__ring" aria-hidden="true"></span>
+          <span class="hub__ring hub__ring--2" aria-hidden="true"></span>
+          <img src="assets/co-deo-emblem.webp" alt="Deo — Matrix Group" />
+        </div>
+        <ul class="companies">
+          <li class="co"><img src="assets/co-deo-matrix.webp" alt="" /><strong>Deo Matrix</strong><span>(Pvt) Ltd</span></li>
+          <li class="co co--key"><img src="assets/co-scbc.webp" alt="" /><strong>SCBC</strong><span>(Pvt) Ltd</span></li>
+          <li class="co"><img src="assets/co-hezron.webp" alt="" /><strong>Hezron Exports</strong><span>(Pvt) Ltd</span></li>
+          <li class="co"><img src="assets/co-edson-voltx.webp" alt="" /><strong>Edson Voltx</strong><span>(Pvt) Ltd</span></li>
+          <li class="co"><img src="assets/co-matrix-my-tax.webp" alt="" /><strong>Matrix My Tax</strong><span>(Pvt) Ltd</span></li>
+        </ul>
+      </div>
+
+      <div class="firms">
+        <article class="firm firm--scbc tilt">
+          <div class="firm__sheen" aria-hidden="true"></div>
+          <div class="firm__top"><img src="assets/co-scbc.webp" alt="" class="firm__badge" /><span class="tag">Since 2018</span></div>
+          <h3 class="firm__name">SCBC</h3>
+          <p class="firm__sub">S&amp;C Business Consultants (Pvt) Ltd</p>
+          <p class="firm__line">“The backbone of your business profile.” Accounting, auditing and business advisory for businesses across Sri Lanka.</p>
+          <ul class="firm__list"><li>Daily monitoring</li><li>Monthly &amp; annual accounts</li><li>Tax filing &amp; consultation</li><li>Company &amp; customs registration</li><li>Business &amp; loan proposals</li><li>Visa accounts &amp; wealth reports</li></ul>
+          <a class="firm__link" href="https://scbcmatrix.com/" target="_blank" rel="noopener">scbcmatrix.com <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="firm firm--matrix tilt">
+          <div class="firm__sheen" aria-hidden="true"></div>
+          <div class="firm__top"><img src="assets/phoenix-light.webp" alt="" class="firm__logo" /><span class="tag tag--light">Since 2018</span></div>
+          <h3 class="firm__name">MATRIX</h3>
+          <p class="firm__sub">Auditors &amp; Co</p>
+          <p class="firm__line">Registered auditors &amp; tax agents — the group's audit arm, adding credibility to every set of accounts.</p>
+          <ul class="firm__list"><li>Annual statutory audit</li><li>Internal audit</li><li>Audit support</li><li>Tax representation</li><li>Risk consulting</li><li>Deal advisory</li></ul>
+          <a class="firm__link" href="https://www.matrixauditors.lk" target="_blank" rel="noopener">matrixauditors.lk <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ MISSION / VALUES ============ -->
+    <section class="purpose">
+      <div class="purpose__grid">
+        <div class="purpose__card reveal">
+          <p class="purpose__label">Mission</p>
+          <p>To empower businesses with accurate financial insights, strong management controls and professional advisory that lead to sustainable growth and success.</p>
+        </div>
+        <div class="purpose__card purpose__card--dark reveal">
+          <p class="purpose__label">Vision</p>
+          <p>To be Sri Lanka's most trusted and innovative business consulting firm — setting the benchmark for financial integrity, efficiency and professional excellence.</p>
+        </div>
+      </div>
+      <ul class="values">
+        <li><b>Integrity</b><span>Honesty, confidentiality and transparency.</span></li>
+        <li><b>Commitment</b><span>High-quality results within agreed timelines.</span></li>
+        <li><b>Innovation</b><span>ERP, paperless systems and inventory-audit software.</span></li>
+        <li><b>Client focus</b><span>Proactive, communicative relationships.</span></li>
+        <li><b>Excellence</b><span>Precision in every engagement.</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="services" id="services" data-tab="services">
+      <div class="head head--split">
+        <div>
+          <p class="kicker">03 · What we do</p>
+          <h2 class="display">Every number, <span class="silver">handled.</span></h2>
+        </div>
+        <p class="head__sub reveal">A one-stop solution for accounting, audit, tax and business advisory — from the day a company is registered to the day it scales.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Service divisions">
+        <button class="tab is-active" role="tab" aria-selected="true" data-tab-btn="legal">Corporate Legal</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab-btn="tax">Income Tax</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab-btn="assure">Accounts &amp; Assurance</button>
+        <span class="tabs__pill" aria-hidden="true"></span>
+      </div>
+
+      <div class="panels">
+        <div class="panel is-active" data-panel="legal" role="tabpanel">
+          <div class="svc"><i>CRP</i><h4>Private Limited registration</h4></div>
+          <div class="svc"><i>CRG</i><h4>Guarantee Limited registration</h4></div>
+          <div class="svc"><i>S&amp;C</i><h4>Charity registration</h4></div>
+          <div class="svc"><i>CTR</i><h4>Corporate tax registration</h4></div>
+          <div class="svc"><i>ITR</i><h4>Income tax registration</h4></div>
+          <div class="svc"><i>VTR</i><h4>VAT registration</h4></div>
+          <div class="svc"><i>CUR</i><h4>Customs registration</h4></div>
+          <div class="svc"><i>SEC</i><h4>Resolutions &amp; secretarial</h4></div>
+          <div class="svc"><i>F-xx</i><h4>Forms 03 · 06 · 13 · 15 · 20</h4></div>
+          <div class="svc"><i>STR</i><h4>Share transfers</h4></div>
+          <div class="svc"><i>S&amp;C</i><h4>Company restructure</h4></div>
+          <div class="svc"><i>S&amp;C</i><h4>EPF / ETF management</h4></div>
+        </div>
+        <div class="panel" data-panel="tax" role="tabpanel" hidden>
+          <div class="svc"><i>CTFR</i><h4>Company returns — P&amp;L reporting</h4></div>
+          <div class="svc"><i>CTFV</i><h4>VAT-registered companies</h4></div>
+          <div class="svc"><i>CTFN</i><h4>Non-operating companies</h4></div>
+          <div class="svc"><i>CTFG</i><h4>Guarantee Limited companies</h4></div>
+          <div class="svc"><i>CTFS</i><h4>Associations &amp; societies</h4></div>
+          <div class="svc"><i>VTF</i><h4>VAT filing</h4></div>
+          <div class="svc"><i>STF</i><h4>SSCL filing</h4></div>
+          <div class="svc"><i>WTF</i><h4>WHT filing</h4></div>
+          <div class="svc"><i>ITFA</i><h4>Self-employed &amp; self-assessed</h4></div>
+          <div class="svc"><i>ITFP</i><h4>Employment &amp; investment income</h4></div>
+          <div class="svc"><i>ITFD</i><h4>Company directors</h4></div>
+          <div class="svc"><i>ITFC</i><h4>Pensioners &amp; senior citizens</h4></div>
+        </div>
+        <div class="panel" data-panel="assure" role="tabpanel" hidden>
+          <div class="svc"><i>DFM</i><h4>Daily finance &amp; monitoring</h4></div>
+          <div class="svc"><i>FSP</i><h4>Monthly &amp; annual statements</h4></div>
+          <div class="svc"><i>EAR</i><h4>External audit reports</h4></div>
+          <div class="svc"><i>IAR</i><h4>Internal audit reports</h4></div>
+          <div class="svc"><i>SAR</i><h4>Society audit reports</h4></div>
+          <div class="svc"><i>S&amp;C</i><h4>International bookkeeping</h4></div>
+          <div class="svc"><i>VPR</i><h4>Visa accounts &amp; wealth reports</h4></div>
+          <div class="svc"><i>LPL</i><h4>Loan proposals</h4></div>
+          <div class="svc"><i>LPR</i><h4>Loan purpose reports</h4></div>
+          <div class="svc"><i>S&amp;C</i><h4>Deal advisory</h4></div>
+          <div class="svc"><i>S&amp;C</i><h4>Risk consulting</h4></div>
+          <div class="svc"><i>S&amp;C</i><h4>Business proposals</h4></div>
+        </div>
+      </div>
+
+      <div class="industries reveal">
+        <span class="industries__label">Industries</span>
+        <span>Trading</span><span>Manufacturing</span><span>Hospitality</span><span>Retail</span><span>Healthcare</span><span>Construction</span><span>Services</span><span>Non-profit</span>
+      </div>
+    </section>
+
+    <!-- ============ JOURNEY ============ -->
+    <section class="journey" id="journey" data-tab="profile">
+      <div class="journey__pin">
+        <div class="journey__head">
+          <p class="kicker">04 · The journey</p>
+          <h2 class="display">Fourteen years, <span class="silver">one direction.</span></h2>
+        </div>
+        <div class="journey__track" id="journeyTrack">
+          <div class="journey__rail" aria-hidden="true"><span id="journeyRail"></span></div>
+          <article class="step"><span class="step__year">2012</span><div class="step__card"><p class="step__org">Kreston MNS &amp; Co</p><h3>Audit trainee</h3><p>Articles with CA Sri Lanka in Trincomalee.</p></div></article>
+          <article class="step"><span class="step__year">2015</span><div class="step__card"><p class="step__org">KPMG · Jaffna</p><h3>Big Four, three promotions</h3><p>Trainee Associate → Associate I → Associate II.</p></div></article>
+          <article class="step"><span class="step__year">2018</span><div class="step__card"><p class="step__org">5 September</p><h3>S&amp;C Reckoning Service</h3><p>Opened under DS Office registration. BBA, University of Jaffna.</p></div></article>
+          <article class="step"><span class="step__year">2021</span><div class="step__card"><p class="step__org">5 November</p><h3>SCBC incorporated</h3><p>S&amp;C Business Consultants (Pvt) Ltd under Companies Act No. 07 of 2007.</p></div></article>
+          <article class="step"><span class="step__year">2024</span><div class="step__card"><p class="step__org">Matrix Auditors &amp; Co</p><h3>Registered Auditor &amp; Tax Agent</h3><p>Statutory audit added to the group.</p></div></article>
+          <article class="step step--key"><span class="step__year">Today</span><div class="step__card"><p class="step__org">Chairman &amp; MD</p><h3>Matrix Group</h3><p>Five companies, 20+ professionals, four offices, 500+ clients.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CREDENTIALS + CV ============ -->
+    <section class="creds" id="credentials" data-tab="profile">
+      <div class="creds__left">
+        <p class="kicker">05 · Credentials</p>
+        <h2 class="display">Qualified to <span class="silver">sign off.</span></h2>
+        <ul class="cred-list">
+          <li><span>Registered Auditor</span><em>Companies (Auditors) Regulations · 2024</em></li>
+          <li><span>Authorised Tax Agent</span><em>Inland Revenue Department · 2024</em></li>
+          <li><span>CA Finalist</span><em>CA Sri Lanka · Strategic Level</em></li>
+          <li><span>MAAT</span><em>AAT Sri Lanka</em></li>
+          <li><span>BBA, Accounting Special</span><em>University of Jaffna · 2018</em></li>
+          <li><span>Certified Business Accountant</span><em>CA Sri Lanka · 2016</em></li>
+        </ul>
+      </div>
+      <div class="creds__right">
+        <div class="cv-card tilt" id="cvCard">
+          <img src="assets/cv-preview.webp" alt="Preview of Shalashian Deo's CV" loading="lazy" />
+          <span class="cv-card__sheen" aria-hidden="true"></span>
+        </div>
+        <a href="assets/Shalashian-Deo-CV.pdf" download class="btn btn--dark btn--block">
+          <span class="btn__shine" aria-hidden="true"></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+          <span>Download CV · PDF</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact" data-tab="contact">
+      <img class="contact__mark" src="assets/phoenix-dark.webp" alt="" aria-hidden="true" />
+      <div class="contact__grid">
+        <div class="contact__text">
+          <p class="kicker">06 · Your compliance partner</p>
+          <h2 class="contact__title">
+            <span class="mask"><span class="rise-c">Let's build</span></span>
+            <span class="mask"><span class="rise-c silver">what's next.</span></span>
+          </h2>
+          <p class="contact__lead reveal">Registering a company, filing a return or preparing for an audit — start with a message.</p>
+          <div class="contact__actions reveal">
+            <a href="#" data-wa target="_blank" rel="noopener" class="btn btn--dark btn--lg">
+              <span class="btn__shine" aria-hidden="true"></span>
+              <svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+              <span>WhatsApp 076 2100 777</span>
+            </a>
+          </div>
+        </div>
+        <div class="vcard-wrap">
+          <div class="vcard tilt" id="vcard">
+            <img src="assets/visiting-card.webp" alt="Visiting card — Shalashian Deo, Chairman & Managing Director" loading="lazy" />
+            <span class="vcard__sheen" aria-hidden="true"></span>
+          </div>
+          <span class="vcard__shadow" aria-hidden="true"></span>
+        </div>
+      </div>
+
+      <div class="follow reveal">
+        <div class="follow__text">
+          <p class="follow__label">Follow</p>
+          <p class="follow__title">Stay connected with Shalashian Deo</p>
+        </div>
+        <div class="social social--tiles" data-social data-names aria-label="Social media"></div>
+      </div>
+
+      <ul class="clist reveal">
+        <li><a href="tel:+94762100757"><span class="clist__ic"><svg viewBox="0 0 24 24"><use href="#i-phone"/></svg></span><span><small>Office</small>076 2100 757</span></a></li>
+        <li><a href="#" data-wa target="_blank" rel="noopener"><span class="clist__ic"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg></span><span><small>WhatsApp</small>076 2100 777</span></a></li>
+        <li><a href="mailto:Director.matrixgroups@gmail.com"><span class="clist__ic"><svg viewBox="0 0 24 24"><use href="#i-mail"/></svg></span><span><small>Director</small>Director.matrixgroups@gmail.com</span></a></li>
+        <li><a href="mailto:matrix.ceylonauditors@gmail.com"><span class="clist__ic"><svg viewBox="0 0 24 24"><use href="#i-mail"/></svg></span><span><small>Firm</small>matrix.ceylonauditors@gmail.com</span></a></li>
+        <li><a href="https://www.deomatrix.com" target="_blank" rel="noopener"><span class="clist__ic"><svg viewBox="0 0 24 24"><use href="#i-globe"/></svg></span><span><small>Group</small>www.deomatrix.com</span></a></li>
+        <li><div><span class="clist__ic"><svg viewBox="0 0 24 24"><use href="#i-pin"/></svg></span><span><small>Offices</small>Trincomalee (HQ) · Kalmunai · Jaffna · Colombo</span></div></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <img src="assets/co-deo-emblem.webp" alt="" />
+      <div><strong>MATRIX GROUP</strong><span>Shalashian Deo · Chairman &amp; MD</span></div>
+    </div>
+    <div class="social social--footer" data-social aria-label="Social media"></div>
+    <nav class="footer__links" aria-label="Group websites">
+      <a href="https://scbcmatrix.com/" target="_blank" rel="noopener"><small>SCBC</small>scbcmatrix.com ↗</a>
+      <a href="https://www.deomatrix.com" target="_blank" rel="noopener"><small>Group</small>deomatrix.com ↗</a>
+      <a href="https://www.matrixauditors.lk" target="_blank" rel="noopener"><small>Audit</small>matrixauditors.lk ↗</a>
+    </nav>
+    <p class="footer__copy">© <span id="year"></span> Shalashian Deo · Matrix Group. All rights reserved.</p>
+  </footer>
+
+  <!-- ============ MOBILE TAB BAR ============ -->
+  <nav class="tabbar" id="tabbar" aria-label="App navigation">
+    <a href="#home" data-go="home" class="is-active"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
+    <a href="#group" data-go="group"><svg viewBox="0 0 24 24"><circle cx="12" cy="6" r="3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/><path d="M12 9v3m0 0-5 4m5-4 5 4"/></svg><span>Group</span></a>
+    <a href="#" data-wa target="_blank" rel="noopener" class="tabbar__fab" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg></a>
+    <a href="#services" data-go="services"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><span>Services</span></a>
+    <a href="#contact" data-go="contact"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg><span>Contact</span></a>
+  </nav>
+
+  <!-- icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+    <symbol id="s-facebook" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></symbol>
+    <symbol id="s-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="s-tiktok" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M16 3c.4 2.3 1.8 3.8 4 4v3.2c-1.5 0-2.9-.4-4-1.2v6.5A5.5 5.5 0 1 1 10.5 10v3.3a2.3 2.3 0 1 0 2.2 2.3V3z"/></symbol>
+    <symbol id="s-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M4.5 9h3v11h-3zM6 3.5a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5zM10 9h2.9v1.5c.4-.8 1.5-1.7 3.1-1.7 3.2 0 3.8 2.1 3.8 4.8V20h-3v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V20H10z"/></symbol>
+    <symbol id="s-youtube" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></symbol>
+    <symbol id="s-x" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.5 3h3l-6.6 7.6L21.7 21h-6.1l-4.8-6.3L5.3 21h-3l7.1-8.1L2 3h6.2l4.4 5.8zm-1 16.2h1.7L7.6 4.7H5.8z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  </svg>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="app.js" defer></script>
+  <script type="module" src="chrome.js"></script>
+</body>
+</html>
